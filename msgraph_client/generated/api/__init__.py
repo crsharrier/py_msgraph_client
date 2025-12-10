@@ -1,0 +1,18 @@
+# flake8: noqa
+
+# import apis into api package
+from msgraph_client.generated.api.drives_drive_api import DrivesDriveApi
+from msgraph_client.generated.api.drives_drive_item_api import DrivesDriveItemApi
+from msgraph_client.generated.api.drives_drive_functions_api import DrivesDriveFunctionsApi
+from msgraph_client.generated.api.drives_list_api import DrivesListApi
+from msgraph_client.generated.api.drives_user_api import DrivesUserApi
+from msgraph_client.generated.api.groups_drive_api import GroupsDriveApi
+from msgraph_client.generated.api.shares_drive_item_api import SharesDriveItemApi
+from msgraph_client.generated.api.shares_list_api import SharesListApi
+from msgraph_client.generated.api.shares_list_item_api import SharesListItemApi
+from msgraph_client.generated.api.shares_permission_api import SharesPermissionApi
+from msgraph_client.generated.api.shares_shared_drive_item_api import SharesSharedDriveItemApi
+from msgraph_client.generated.api.shares_site_api import SharesSiteApi
+from msgraph_client.generated.api.shares_user_api import SharesUserApi
+from msgraph_client.generated.api.users_drive_api import UsersDriveApi
+
